@@ -25,7 +25,7 @@
             padding: 10px;
         }
         header p{
-            font-size: 9px;
+            font-size: 20px;
         }
         header, footer {
             background-color: rgb(153, 153, 190);
@@ -82,7 +82,7 @@ body {
             background-color: rgb(177, 177, 212);
             margin: 0;
             font-family: "Baumans", swap, normal;
-            font-size: 15px;
+            font-size: 20px;
             text-decoration: none;
             color: rgb(143, 86, 134);;
             display: flex;
